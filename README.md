@@ -12,7 +12,7 @@ La app pide una contraseña al abrirse. La contraseña cambia cada 15 días (el 
 - La contraseña de un periodo no abre la app en ningún otro periodo.
 - Una vez dentro, la app sigue abierta en esa pestaña del navegador aunque se recargue. Al cerrar la pestaña, vuelve a pedir la contraseña.
 - Las mayúsculas, los espacios y los guiones no importan al escribirla.
-- La versión actual funciona hasta el 17/12/2028. Antes de esa fecha hay que generar una versión nueva.
+- La versión actual funciona hasta el 26/11/2032. Antes de esa fecha hay que generar una versión nueva.
 
 ## Estructura
 
